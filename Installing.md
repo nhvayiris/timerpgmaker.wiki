@@ -19,7 +19,7 @@ The game is designed for CO6009 Dissertation Module i.e. The game only highlight
 4. Windows 7/8/8.1/10 (32bit/64bit) 
  
 # Installing
-* To download the latest version of the game, please head on to this link. 
+* To download the latest version of the game, please head on to [this link.](https://drive.google.com/file/d/1ILRGxLMtx5VrnOyBqhI_9B5kUE25pbLG/view). 
 * Then select Download Zip. 
 * Once file has been downloaded, extract the file to another location for example Desktop. 
 * To run the game, click on Game.exe.
